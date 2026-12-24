@@ -3,9 +3,9 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Projects](https://img.shields.io/badge/Projects-1%2F6%20complete-brightgreen.svg)](#projects)
-[![Status](https://img.shields.io/badge/Status-Active-success.svg)](#roadmap)
+[![Status](https://img.shields.io/badge/Status-Active-success.svg)](#project-checklist)
 
-Python fundamentals projects built as part of a **30 Days, 30 Projects** challenge. This repository focuses on clean core logic, command-line tools, data handling, and well-tested Python code using mostly the standard library.
+Python fundamentals projects. This repository focuses on clean core logic, command-line tools, data handling, and well-tested Python code using mostly the standard library.
 
 ## About
 
@@ -101,14 +101,14 @@ OK
 - Python 3.10 or newer
 - No external packages for the completed Smart Calculator project
 
-## Roadmap
+## Project Checklist
 
-- [x] Day 1 — Smart Calculator
-- [ ] Day 2 — Password Generator
-- [ ] Day 3 — Todo List CLI
-- [ ] Day 4 — Expense Tracker
-- [ ] Day 5 — Contact Management System
-- [ ] Day 6 — Quiz Application
+- [x] Smart Calculator
+- [ ] Password Generator
+- [ ] Todo List CLI
+- [ ] Expense Tracker
+- [ ] Contact Management System
+- [ ] Quiz Application
 
 ## Author
 

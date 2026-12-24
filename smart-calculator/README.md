@@ -1,6 +1,6 @@
 # Smart Calculator
 
-**Day 1 of 30 — Python Lab**
+**Python Lab Project**
 
 A safe command-line calculator that evaluates full expressions like
 `sqrt(144) + 2**3` or `sin(pi / 2)` — without ever using `eval()`.
